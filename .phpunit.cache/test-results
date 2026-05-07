@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"Netnak\\Minimatic\\Tests\\Feature\\MiddlewareTest::test_middleware_minifies_html_response":0.035,"Netnak\\Minimatic\\Tests\\Unit\\MinimaticTest::test_minifies_html":0}}
